@@ -1,16 +1,26 @@
 {
-  "id": "coolcode-tool-template",
-  "title": "CoolCode Tool Starter",
-  "description": "A browser-only example that trims lines and removes exact duplicates.",
-  "category": "security",
-  "tags": ["text", "lines", "duplicates"],
-  "icon": "scan-search",
-  "url": "/coolcode-tool-template/",
-  "source": "https://github.com/jsdyer/coolcode-tool-template",
+  "id": "noticegarage",
+  "title": "Notice Garage",
+  "description": "Build a small garage by make, model and year. Compare Canadian recall histories and open the original checks without entering a VIN.",
+  "category": "disclosures",
+  "tags": [
+    "vehicle",
+    "car",
+    "recalls",
+    "transport",
+    "canada",
+    "model",
+    "year",
+    "history",
+    "comparison"
+  ],
+  "icon": "shield-alert",
+  "url": "/noticegarage/",
+  "source": "https://github.com/jsdyer/noticegarage",
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "local",
-    "detail": "The browser reads the text you paste and compares its lines."
+    "mode": "live",
+    "detail": "Reads Transport Canada records from Recall Radar when you choose a make. The date on screen identifies its monthly file."
   }
 }
